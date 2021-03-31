@@ -12,34 +12,13 @@ import {
   Alert
 } from 'react-bootstrap';
 import { A } from 'hookrouter';
+import NavBar from '../nav/nav';
 
 function Home() {
   const [show, setShow] = useState(true)
   return (
     <>
-      <Navbar bg="light" expand="lg">
-        <Navbar.Brand href="#home">React-Bootstrap</Navbar.Brand>
-        <Navbar.Toggle aria-controls="basic-navbar-nav" />
-        <Navbar.Collapse id="basic-navbar-nav">
-          <Nav className="mr-auto">
-            <Nav.Link href="#home">Link</Nav.Link>
-            <NavDropdown title="Dropdown" id="basic-nav-dropdown">
-              <NavDropdown.Item href="/cadastrar">Cadastrar 1</NavDropdown.Item>
-              <NavDropdown.Item href="/cadastrar">Cadastrar 2</NavDropdown.Item>
-              <NavDropdown.Item href="/cadastrar">Cadastrar 3</NavDropdown.Item>
-              <NavDropdown.Divider />
-              <NavDropdown.Item href="/">Sair</NavDropdown.Item>
-            </NavDropdown>
-          </Nav>
-          <Form inline>
-            <FormControl type="text" placeholder="Search" className="mr-sm-2" />
-            <Button variant="outline-success">Buscar</Button>
-          </Form>
-        </Navbar.Collapse>
-      </Navbar>
-      <Alert variant="success" onClose={() => setShow(false)} dismissible>
-        Está é uma notificação de sucesso...
-      </Alert>
+      <NavBar />
       <Jumbotron>
         <h1>Saudações!</h1>
         <p>

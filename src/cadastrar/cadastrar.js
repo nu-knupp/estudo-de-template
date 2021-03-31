@@ -9,16 +9,22 @@ import {
     Alert,
 } from 'react-bootstrap';
 import { A } from 'hookrouter';
+import NavBar from '../nav/nav';
 
 function Cadastrar() {
     const [show, setShow] = useState(false);
     const handleClose = () => setShow(false);
     const handleShow = () => setShow(true);
     return (
-        <Jumbotron>
-            <h1 className="text-center">Cadastrar</h1>
-            <Container>
-                <Form>
+        <>
+            <NavBar />
+            <Container style={{
+                background: '#DEEAF3',
+                borderRadius: '1rem',
+                marginTop: '1.5rem'
+            }}>
+                <Form style={{ padding: '2rem' }}>
+                    <h1 className="text-center" style={{ marginBottom: '3rem' }}>Cadastrar</h1>
                     <Form.Row>
                         <Form.Group as={Col} controlId="formGridEmail">
                             <Form.Label>Email</Form.Label>
@@ -85,23 +91,19 @@ function Cadastrar() {
                     keyboard={false}
                 >
                     <Modal.Header closeButton>
-                        <Modal.Title>Modal title</Modal.Title>
+                        <Modal.Title>Cadastro Salvo</Modal.Title>
                     </Modal.Header>
                     <Modal.Body>
-                        I will not close if you click outside me. Don't even try to press
-                        escape key.
+                        O cadastro foi salvo com sucesso!
                     </Modal.Body>
                     <Modal.Footer>
-                        <Button variant="secondary" onClick={handleClose}>
-                            Cancelar
-                        </Button>
-                        <Button variant="primary" onClick={handleClose}>
-                            Salvar
+                        <Button variant="outline-success" onClick={handleClose}>
+                            Continuar
                         </Button>
                     </Modal.Footer>
                 </Modal>
             </Container>
-        </Jumbotron >
+        </>
     );
 }
 

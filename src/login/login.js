@@ -4,14 +4,15 @@ import { A } from 'hookrouter';
 
 function Login() {
     return (
-        <Container style={{
+        <Container fluid="lg" style={{
             background: '#A5CEEE',
             width: '30%',
             height: '100%',
-            marginTop: '10rem'
+            marginTop: '10rem',
+            borderRadius: '1rem'
         }}>
             <Row className="justify-content-md-center">
-                < Form >
+                <Form style={{ margin: '3rem' }}>
                     <Form.Group controlId="formBasicEmail">
                         <Form.Label>Email address</Form.Label>
                         <Form.Control type="email" placeholder="Enter email" />
