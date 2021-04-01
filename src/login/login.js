@@ -1,8 +1,8 @@
 import React from 'react';
-import { Form, Container, Row } from 'react-bootstrap';
-import { A } from 'hookrouter';
+import { Form, Container, Row, Button } from 'react-bootstrap';
 
 function Login() {
+
     return (
         <Container fluid="lg" style={{
             background: '#A5CEEE',
@@ -28,7 +28,13 @@ function Login() {
                     <Form.Group controlId="formBasicCheckbox">
                         <Form.Check type="checkbox" label="Check me out" />
                     </Form.Group>
-                    <A href="/home" className="btn btn-primary active">Entrar</A>
+                    <Button
+                        href="/home"
+                        variant="primary"
+                        block
+                    >
+                        Entrar
+                    </Button>
                 </Form >
             </Row >
         </Container >
