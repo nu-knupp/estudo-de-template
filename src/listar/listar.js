@@ -1,5 +1,5 @@
 import React from 'react';
-import * as S from './style'
+import * as S from './styles'
 import { Table, Container, Pagination, Button } from 'react-bootstrap';
 import NavBar from '../nav/nav';
 
@@ -61,13 +61,15 @@ function Listar() {
                     </Table>
                 </Container>
             </S.Container>
-            <Pagination size="sm" style={{ margin: '2rem' }}>
-                <Pagination.First />
-                <Pagination.Prev />
-                {items}
-                <Pagination.Next />
-                <Pagination.Last />
-            </Pagination>
+            <S.Pagination>
+                <Pagination size="sm">
+                    <Pagination.First />
+                    <Pagination.Prev />
+                    {items}
+                    <Pagination.Next />
+                    <Pagination.Last />
+                </Pagination>
+            </S.Pagination>
         </>
     );
 }

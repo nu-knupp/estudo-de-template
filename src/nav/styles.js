@@ -5,7 +5,8 @@ export const Navbar = styled.div`
 `
 export const DropdownMenu = styled.div`
     background: #DEEAF3;
+
 `
-export const DropdownDivider = styled.div`
+export const DropdownDivider = styled.menu`
     background: #A5CEEE;
 `

@@ -12,3 +12,7 @@ export const Button = styled.h5`
     margin-left: 2rem;
     margin-bottom: 2rem;
 `
+
+export const Pagination = styled.div`
+    margin: 2rem;
+`
