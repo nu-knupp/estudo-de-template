@@ -6,7 +6,7 @@ import {
     Col,
     Modal,
     Button,
-    Alert,
+    Alert
 } from 'react-bootstrap';
 import NavBar from '../nav/nav';
 
